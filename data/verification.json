@@ -1,13 +1,13 @@
 {
  "latest": {
-  "generated_at": "2026-12-01T19:53:51+00:00",
+  "generated_at": "2026-12-04T03:33:40+00:00",
   "checks_total": 517,
-  "checks_passed": 443,
-  "checks_warn": 70,
+  "checks_passed": 440,
+  "checks_warn": 73,
   "checks_failed": 4,
   "metrics_total": 41,
-  "metrics_off_track": 25,
-  "metrics_watch": 2,
+  "metrics_off_track": 26,
+  "metrics_watch": 1,
   "metrics_on_track": 5,
   "metrics_rated": 32,
   "checks": [
@@ -30,7 +30,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-10-31 (31 days old)"
+    "detail": "latest observation 2026-10-31 (34 days old)"
    },
    {
     "metric": "inflation",
@@ -51,7 +51,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-09-30 (62 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "prices_vs_wages",
@@ -121,7 +121,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-09-30 (62 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "real_wages",
@@ -156,7 +156,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-09-30 (62 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "electricity",
@@ -170,7 +170,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-09-30 (62 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "mortgage",
@@ -198,7 +198,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-11-30 (1 days old)"
+    "detail": "latest observation 2026-11-30 (4 days old)"
    },
    {
     "metric": "consumer_confidence",
@@ -212,7 +212,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-10-31 (31 days old)"
+    "detail": "latest observation 2026-10-31 (34 days old)"
    },
    {
     "metric": "unemployment",
@@ -233,21 +233,21 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "public_private_jobs",
     "check": "cross-source check: private + public = total filled jobs ('000)",
     "status": "pass",
     "critical": false,
-    "detail": "Private + public = 16326.12, Total filled jobs = 16323.00 (difference 3.12, tolerance 81.6149957201421)"
+    "detail": "Private + public = 16257.40, Total filled jobs = 16264.26 (difference 6.86, tolerance 81.3212876677622)"
    },
    {
     "metric": "public_private_jobs",
     "check": "plausible range: public share of job growth",
     "status": "pass",
     "critical": false,
-    "detail": "16.23986253407192 within [-100, 200]"
+    "detail": "21.583192469335856 within [-100, 200]"
    },
    {
     "metric": "jobs_by_sector",
@@ -261,126 +261,133 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "jobs_by_sector",
     "check": "cross-source check: 19 industries sum to total filled jobs ('000)",
     "status": "pass",
     "critical": false,
-    "detail": "Sum of industries = 16323.00, Total filled jobs = 16323.00 (difference 0.00, tolerance 81.6149957201421)"
+    "detail": "Sum of industries = 16264.26, Total filled jobs = 16264.26 (difference 0.00, tolerance 81.3212876677622)"
    },
    {
     "metric": "jobs_by_sector",
     "check": "plausible range: non-market share of growth",
     "status": "pass",
     "critical": false,
-    "detail": "52.296842109151385 within [-500, 500]"
+    "detail": "48.403953255277536 within [-500, 500]"
    },
    {
     "metric": "productivity",
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "productivity",
     "check": "plausible range: productivity index",
     "status": "pass",
     "critical": false,
-    "detail": "99.4 within [50, 150]"
+    "detail": "101.0 within [50, 150]"
    },
    {
     "metric": "gdp_per_capita",
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "gdp_per_capita",
     "check": "cross-source check: year-ended GDP per capita growth",
     "status": "pass",
     "critical": false,
-    "detail": "ABS levels = 0.68, RBA Table H1 = 0.70 (difference 0.02, tolerance 0.15)"
+    "detail": "ABS levels = 0.52, RBA Table H1 = 0.50 (difference 0.02, tolerance 0.15)"
    },
    {
     "metric": "gdp_per_capita",
     "check": "cross-source check: year-ended GDP growth",
     "status": "pass",
     "critical": false,
-    "detail": "ABS levels = 2.14, RBA Table H1 = 2.10 (difference 0.04, tolerance 0.15)"
+    "detail": "ABS levels = 1.91, RBA Table H1 = 1.90 (difference 0.01, tolerance 0.15)"
    },
    {
     "metric": "gdp_per_capita",
     "check": "plausible range: GDP per capita change since June qtr 2022",
     "status": "pass",
     "critical": false,
-    "detail": "-0.2516577454661606 within [-15, 25]"
+    "detail": "-0.027268123563550795 within [-15, 25]"
    },
    {
     "metric": "household_income",
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-03-31 (245 days old)"
+    "detail": "latest observation 2026-03-31 (248 days old)"
    },
    {
     "metric": "household_income",
     "check": "plausible range: real disposable income per person ($/yr)",
     "status": "pass",
     "critical": false,
-    "detail": "61128.38989728235 within [20000, 120000]"
+    "detail": "63510.88062117674 within [20000, 120000]"
+   },
+   {
+    "metric": "household_income",
+    "check": "revision detected",
+    "status": "warn",
+    "critical": false,
+    "detail": "-2.2 → -2.0 for the same period (official statistics are routinely revised)"
    },
    {
     "metric": "government_size",
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "government_size",
     "check": "plausible range: public demand share",
     "status": "pass",
     "critical": false,
-    "detail": "28.8 within [10, 50]"
+    "detail": "28.6 within [10, 50]"
    },
    {
     "metric": "demand_growth",
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "demand_growth",
     "check": "plausible range: private demand contribution",
     "status": "pass",
     "critical": false,
-    "detail": "0.18266026740786181 within [-6, 6]"
+    "detail": "1.0717760490393777 within [-6, 6]"
    },
    {
     "metric": "demand_growth",
     "check": "plausible range: public demand contribution",
     "status": "pass",
     "critical": false,
-    "detail": "0.08035443815780763 within [-3, 3]"
+    "detail": "0.1632558184852513 within [-3, 3]"
    },
    {
     "metric": "demand_growth",
     "check": "cross-source check: year-ended GDP growth",
     "status": "pass",
     "critical": false,
-    "detail": "RBA H1 published = 2.10, recomputed from levels = 2.14 (difference 0.04, tolerance 0.15)"
+    "detail": "RBA H1 published = 1.90, recomputed from levels = 1.91 (difference 0.01, tolerance 0.15)"
    },
    {
     "metric": "housing_accord",
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-06-30 (157 days old)"
    },
    {
     "metric": "housing_accord",
@@ -394,7 +401,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-09-30 (62 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "home_prices",
@@ -408,7 +415,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-03-31 (245 days old)"
+    "detail": "latest observation 2026-03-31 (248 days old)"
    },
    {
     "metric": "migration",
@@ -422,28 +429,28 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "household_payments",
     "check": "plausible range: mortgage interest share of gross income (%)",
     "status": "pass",
     "critical": false,
-    "detail": "5.39 within [1, 20]"
+    "detail": "5.67 within [1, 20]"
    },
    {
     "metric": "household_payments",
     "check": "plausible range: income tax share of gross income (%)",
     "status": "pass",
     "critical": false,
-    "detail": "15.66 within [5, 30]"
+    "detail": "16.19 within [5, 30]"
    },
    {
     "metric": "people_per_home",
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-03-31 (245 days old)"
+    "detail": "latest observation 2026-03-31 (248 days old)"
    },
    {
     "metric": "people_per_home",
@@ -457,7 +464,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-09-30 (62 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "rents_vs_wages",
@@ -471,7 +478,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-10-31 (31 days old)"
+    "detail": "latest observation 2026-10-31 (34 days old)"
    },
    {
     "metric": "fuel_prices",
@@ -485,7 +492,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-06-30 (157 days old)"
    },
    {
     "metric": "price_to_earnings",
@@ -493,13 +500,6 @@
     "status": "pass",
     "critical": false,
     "detail": "9.72 within [3, 20]"
-   },
-   {
-    "metric": "price_to_earnings",
-    "check": "revision detected",
-    "status": "warn",
-    "critical": false,
-    "detail": "9.8 → 9.7 for the same period (official statistics are routinely revised)"
    },
    {
     "metric": "tax_take",
@@ -513,7 +513,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-06-30 (154 days old)"
+    "detail": "latest observation 2026-09-30 (65 days old)"
    },
    {
     "metric": "living_standards_decades",
@@ -527,7 +527,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-10-31 (31 days old)"
+    "detail": "latest observation 2026-10-31 (34 days old)"
    },
    {
     "metric": "employment",
@@ -541,7 +541,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-10-31 (31 days old)"
+    "detail": "latest observation 2026-10-31 (34 days old)"
    },
    {
     "metric": "womens_participation",
@@ -555,7 +555,7 @@
     "check": "freshness",
     "status": "pass",
     "critical": false,
-    "detail": "latest observation 2026-05-31 (184 days old)"
+    "detail": "latest observation 2026-05-31 (187 days old)"
    },
    {
     "metric": "gender_pay_gap",
@@ -629,10 +629,10 @@
    },
    {
     "metric": "emissions_target",
-    "check": "manual verification date",
-    "status": "pass",
+    "check": "manual re-verification due",
+    "status": "warn",
     "critical": false,
-    "detail": "verified 2026-09-14, next check by 2026-12-01"
+    "detail": "recheck_by 2026-12-01 has passed: figure must be re-verified against source"
    },
    {
     "metric": "defence_spending",
@@ -3038,16 +3038,16 @@
    {
     "metric": "sources",
     "check": "link resolves",
-    "status": "pass",
+    "status": "warn",
     "critical": false,
-    "detail": "https://www.hrw.org/news/2024/11/28/australia-passes-harsh-new-anti-migration-laws"
+    "detail": "https://www.hrw.org/news/2024/11/28/australia-passes-harsh-new-anti-migration-laws returned 403 to automated check (site blocks bots). Verify manually"
    },
    {
     "metric": "sources",
     "check": "link resolves",
-    "status": "pass",
+    "status": "warn",
     "critical": false,
-    "detail": "https://www.hrw.org/news/2026/03/12/australias-cynical-and-cruel-bill-to-suspend-temporary-visas-0"
+    "detail": "https://www.hrw.org/news/2026/03/12/australias-cynical-and-cruel-bill-to-suspend-temporary-visas-0 returned 403 to automated check (site blocks bots). Verify manually"
    },
    {
     "metric": "sources",
@@ -3634,241 +3634,489 @@
   "sources": {
    "rba_g1": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/g1-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 39998,
     "published": "29-Oct-2026"
    },
    "abs_cpi_allgroups": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.10001.10.50.Q?startPeriod=2020-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 1603
    },
    "abs_cpi_monthly": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1+3.10001.10.50.M?startPeriod=2024-01&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 2852
    },
    "abs_cpi_groups": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.40055+115528+115522+115498+20001+115486+115493+40081+10001.10.50.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 47612
    },
    "abs_wpi": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,WPI/1.THRPEB.1+2+7.TOT.10.AUS.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 17108
    },
    "rba_h4": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/h4-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 19210,
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 19244,
     "published": "19-Nov-2026"
    },
    "rba_f6": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/f6-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 37982,
     "published": "06-Nov-2026"
    },
    "rba_f1.1": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 43972,
     "published": "01-Dec-2026"
    },
    "rba_a2": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/a2-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 5324,
     "published": "03-Nov-2026"
    },
    "rba_h3": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/h3-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 28830,
-    "published": "11-Nov-2026"
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 30608,
+    "published": "02-Dec-2026"
    },
    "rba_h5": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/h5-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 73284,
     "published": "20-Nov-2026"
    },
    "abs_lf_ur": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M13.3.1599.20.AUS.M?startPeriod=2025-01&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 1529
    },
    "abs_labour_account": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,LABOUR_ACCT_Q/M12+M13+M14.AUS..20.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 399170
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 414970
    },
    "abs_ana": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,ANA_AGG/M1.GPM+GPM_PCA.20.AUS.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 11488
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 11609
    },
    "rba_h1": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/h1-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 29336,
-    "published": "03-Sep-2026"
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 29434,
+    "published": "03-Dec-2026"
    },
    "rba_h2": {
     "url": "https://www.rba.gov.au/statistics/tables/csv/h2-data.csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 45273,
-    "published": "03-Sep-2026"
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 45421,
+    "published": "03-Dec-2026"
    },
    "abs_erp": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_COMP_Q/10.AUS.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 5284
    },
    "abs_building": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,BUILDING_ACTIVITY/M6+M7.AUS.CUR.1.9.100.10.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 14438
    },
    "abs_dwell_price": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,RES_DWELL_ST/5.AUS.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 3454
    },
    "abs_nom": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_COMP_Q/9+10.AUS.Q?startPeriod=2003-Q2&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 9998
    },
    "abs_building_comp": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,BUILDING_ACTIVITY/M7.AUS.CUR.1.9.100.10.Q?startPeriod=2021-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 1821
    },
    "abs_5206020_page": {
     "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 539976
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 550931
    },
    "abs_5206020": {
-    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/jun-2026/5206020_Household_Income.xlsx",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 270125
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026/5206020_Household_Income.xlsx",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 271008
    },
    "abs_erp_long": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_COMP_Q/10.AUS.Q?startPeriod=2001-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 5732
    },
    "abs_building_comp_long": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,BUILDING_ACTIVITY/M7.AUS.CUR.1.9.100.10.Q?startPeriod=2001-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 7901
    },
    "abs_cpi_rents": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.115522.10.50.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 5428
    },
    "abs_cpi_fuel_q": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.40081+10001.10.50.Q?startPeriod=2003-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 10562
    },
    "abs_cpi_fuel_m": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.40081.10.50.M?startPeriod=2023-01&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 2673
    },
    "abs_dwell_price_long": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,RES_DWELL_ST/5.AUS.Q?startPeriod=2011-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 3454
    },
    "abs_awe_ft": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,AWE/2.1.3.7.TOT.10.AUS.S?startPeriod=2011&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 1914
    },
    "budget_bp1_bs11": {
     "url": "https://budget.gov.au/content/bp1/download/bp1_bs-11.docx",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 338294
    },
    "abs_nndi_pc": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,ANA_AGG/M1.NNDI_PCA.20.AUS.Q?startPeriod=1959-Q1&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
-    "bytes": 13417
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
+    "bytes": 13502
    },
    "abs_lf_emp": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.AUS.M?startPeriod=1978-02&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 38921
    },
    "abs_lf_part_sex": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M12.1+2.1599.20.AUS.M?startPeriod=1978-02&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 76039
    },
    "abs_awe_ote_sex": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,AWE/3.1.1+2.7.TOT.10.AUS.S?startPeriod=1994&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 7481
    },
    "imf_cpi_monthly": {
     "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARG,AUS,BRA,CAN,CHN,FRA,DEU,IND,IDN,ITA,JPN,KOR,MEX,RUS,SAU,ZAF,TUR,GBR,USA.CPI._T.YOY_PCH_PA_PT.M?c%5BTIME_PERIOD%5D=ge:2004-01&c%5BTYPE_OF_TRANSFORMATION%5D=YOY_PCH_PA_PT&c%5BCOICOP_1999%5D=_T&c%5BINDEX_TYPE%5D=CPI&c%5BFREQUENCY%5D=M&dimensionAtObservation=AllDimensions",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 270880
    },
    "abs_cpi_indicator_yoy": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI_M/3.10001.10.50.M?startPeriod=2018-01&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 4954
    },
    "abs_cpi_monthly_yoy": {
     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/3.10001.10.50.M?startPeriod=2025-04&format=csv",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 1141
    },
    "imf_LUR": {
     "url": "https://www.imf.org/external/datamapper/api/v1/LUR/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 57997
    },
    "imf_GGXWDG_NGDP": {
     "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 97769
    },
    "imf_GGXCNL_NGDP": {
     "url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 104392
    },
    "imf_G_X_G01_GDP_PT": {
     "url": "https://www.imf.org/external/datamapper/api/v1/G_X_G01_GDP_PT/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 183849
    },
    "imf_PPPPC": {
     "url": "https://www.imf.org/external/datamapper/api/v1/PPPPC/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 179284
    },
    "imf_NGDP_RPCH": {
     "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 121784
    },
    "wb_MS.MIL.XPND.GD.ZS": {
     "url": "https://api.worldbank.org/v2/country/ARG;AUS;BRA;CAN;CHN;FRA;DEU;IND;IDN;ITA;JPN;KOR;MEX;RUS;SAU;ZAF;TUR;GBR;USA/indicator/MS.MIL.XPND.GD.ZS?format=json&per_page=5000&date=2000:2030",
-    "retrieved_at": "2026-12-01T19:53:51+00:00",
+    "retrieved_at": "2026-12-04T03:33:40+00:00",
     "bytes": 109545
    }
   }
  },
  "history": [
+  {
+   "generated_at": "2026-12-04T03:33:40+00:00",
+   "checks_total": 517,
+   "checks_passed": 440,
+   "checks_warn": 73,
+   "checks_failed": 4,
+   "metrics_total": 41,
+   "metrics_off_track": 26,
+   "metrics_watch": 1,
+   "metrics_on_track": 5,
+   "metrics_rated": 32,
+   "sources": {
+    "rba_g1": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/g1-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 39998,
+     "published": "29-Oct-2026"
+    },
+    "abs_cpi_allgroups": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.10001.10.50.Q?startPeriod=2020-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 1603
+    },
+    "abs_cpi_monthly": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1+3.10001.10.50.M?startPeriod=2024-01&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 2852
+    },
+    "abs_cpi_groups": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.40055+115528+115522+115498+20001+115486+115493+40081+10001.10.50.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 47612
+    },
+    "abs_wpi": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,WPI/1.THRPEB.1+2+7.TOT.10.AUS.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 17108
+    },
+    "rba_h4": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/h4-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 19244,
+     "published": "19-Nov-2026"
+    },
+    "rba_f6": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/f6-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 37982,
+     "published": "06-Nov-2026"
+    },
+    "rba_f1.1": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 43972,
+     "published": "01-Dec-2026"
+    },
+    "rba_a2": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/a2-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 5324,
+     "published": "03-Nov-2026"
+    },
+    "rba_h3": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/h3-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 30608,
+     "published": "02-Dec-2026"
+    },
+    "rba_h5": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/h5-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 73284,
+     "published": "20-Nov-2026"
+    },
+    "abs_lf_ur": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M13.3.1599.20.AUS.M?startPeriod=2025-01&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 1529
+    },
+    "abs_labour_account": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,LABOUR_ACCT_Q/M12+M13+M14.AUS..20.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 414970
+    },
+    "abs_ana": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,ANA_AGG/M1.GPM+GPM_PCA.20.AUS.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 11609
+    },
+    "rba_h1": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/h1-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 29434,
+     "published": "03-Dec-2026"
+    },
+    "rba_h2": {
+     "url": "https://www.rba.gov.au/statistics/tables/csv/h2-data.csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 45421,
+     "published": "03-Dec-2026"
+    },
+    "abs_erp": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_COMP_Q/10.AUS.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 5284
+    },
+    "abs_building": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,BUILDING_ACTIVITY/M6+M7.AUS.CUR.1.9.100.10.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 14438
+    },
+    "abs_dwell_price": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,RES_DWELL_ST/5.AUS.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 3454
+    },
+    "abs_nom": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_COMP_Q/9+10.AUS.Q?startPeriod=2003-Q2&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 9998
+    },
+    "abs_building_comp": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,BUILDING_ACTIVITY/M7.AUS.CUR.1.9.100.10.Q?startPeriod=2021-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 1821
+    },
+    "abs_5206020_page": {
+     "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 550931
+    },
+    "abs_5206020": {
+     "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026/5206020_Household_Income.xlsx",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 271008
+    },
+    "abs_erp_long": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_COMP_Q/10.AUS.Q?startPeriod=2001-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 5732
+    },
+    "abs_building_comp_long": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,BUILDING_ACTIVITY/M7.AUS.CUR.1.9.100.10.Q?startPeriod=2001-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 7901
+    },
+    "abs_cpi_rents": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.115522.10.50.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 5428
+    },
+    "abs_cpi_fuel_q": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.40081+10001.10.50.Q?startPeriod=2003-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 10562
+    },
+    "abs_cpi_fuel_m": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/1.40081.10.50.M?startPeriod=2023-01&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 2673
+    },
+    "abs_dwell_price_long": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,RES_DWELL_ST/5.AUS.Q?startPeriod=2011-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 3454
+    },
+    "abs_awe_ft": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,AWE/2.1.3.7.TOT.10.AUS.S?startPeriod=2011&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 1914
+    },
+    "budget_bp1_bs11": {
+     "url": "https://budget.gov.au/content/bp1/download/bp1_bs-11.docx",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 338294
+    },
+    "abs_nndi_pc": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,ANA_AGG/M1.NNDI_PCA.20.AUS.Q?startPeriod=1959-Q1&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 13502
+    },
+    "abs_lf_emp": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.AUS.M?startPeriod=1978-02&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 38921
+    },
+    "abs_lf_part_sex": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,LF/M12.1+2.1599.20.AUS.M?startPeriod=1978-02&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 76039
+    },
+    "abs_awe_ote_sex": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,AWE/3.1.1+2.7.TOT.10.AUS.S?startPeriod=1994&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 7481
+    },
+    "imf_cpi_monthly": {
+     "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/ARG,AUS,BRA,CAN,CHN,FRA,DEU,IND,IDN,ITA,JPN,KOR,MEX,RUS,SAU,ZAF,TUR,GBR,USA.CPI._T.YOY_PCH_PA_PT.M?c%5BTIME_PERIOD%5D=ge:2004-01&c%5BTYPE_OF_TRANSFORMATION%5D=YOY_PCH_PA_PT&c%5BCOICOP_1999%5D=_T&c%5BINDEX_TYPE%5D=CPI&c%5BFREQUENCY%5D=M&dimensionAtObservation=AllDimensions",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 270880
+    },
+    "abs_cpi_indicator_yoy": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI_M/3.10001.10.50.M?startPeriod=2018-01&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 4954
+    },
+    "abs_cpi_monthly_yoy": {
+     "url": "https://data.api.abs.gov.au/rest/data/ABS,CPI/3.10001.10.50.M?startPeriod=2025-04&format=csv",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 1141
+    },
+    "imf_LUR": {
+     "url": "https://www.imf.org/external/datamapper/api/v1/LUR/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 57997
+    },
+    "imf_GGXWDG_NGDP": {
+     "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 97769
+    },
+    "imf_GGXCNL_NGDP": {
+     "url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 104392
+    },
+    "imf_G_X_G01_GDP_PT": {
+     "url": "https://www.imf.org/external/datamapper/api/v1/G_X_G01_GDP_PT/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 183849
+    },
+    "imf_PPPPC": {
+     "url": "https://www.imf.org/external/datamapper/api/v1/PPPPC/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 179284
+    },
+    "imf_NGDP_RPCH": {
+     "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/ARG/AUS/BRA/CAN/CHN/FRA/DEU/IND/IDN/ITA/JPN/KOR/MEX/RUS/SAU/ZAF/TUR/GBR/USA",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 121784
+    },
+    "wb_MS.MIL.XPND.GD.ZS": {
+     "url": "https://api.worldbank.org/v2/country/ARG;AUS;BRA;CAN;CHN;FRA;DEU;IND;IDN;ITA;JPN;KOR;MEX;RUS;SAU;ZAF;TUR;GBR;USA/indicator/MS.MIL.XPND.GD.ZS?format=json&per_page=5000&date=2000:2030",
+     "retrieved_at": "2026-12-04T03:33:40+00:00",
+     "bytes": 109545
+    }
+   }
+  },
   {
    "generated_at": "2026-12-01T19:53:51+00:00",
    "checks_total": 517,
